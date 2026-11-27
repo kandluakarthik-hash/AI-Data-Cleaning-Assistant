@@ -81,3 +81,9 @@ The project was tested using a sample dataset containing:
 
 ## Expected Output
 The application displays the original dataset, data quality information, outlier detection results, and cleaned
+
+## 🎥 Project Demo Video
+
+Watch the AI Data Cleaning Assistant project demonstration:
+
+[▶️ Click here to watch the Project Demo on YouTube](https://youtu.be/O4P6RE3esQg)
